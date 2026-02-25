@@ -9,3 +9,5 @@
                                                                                                                                       
                                                                                                                                                                                                                                                                                                                                                   
 Hello! Thank you Downloading my MusicDetectorTemplate.
+
+PS ik that ontop of the txt above its all scrambled, but this can be fixable if you download the program.
